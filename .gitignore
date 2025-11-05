@@ -1,0 +1,10 @@
+deal/
+save_stroke_pth/
+save_stroke_pth_01
+save_stroke_pth_02
+out_split_paths
+dataset
+.idea
+__pycache__
+diff_epoch14.png
+diff_epoch15.png
